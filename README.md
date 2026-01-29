@@ -1,4 +1,4 @@
-# EI Jeux évolutionnaires - Algorithme Génétique
+# Optimisation du rebouclement plasmidique par algorithme génétique
 
 Ce projet utilise un **algorithme génétique** pour optimiser les paramètres géométriques (angles de *Twist* et de *Wedge*) de dinucléotides afin de modéliser la trajectoire 3D d'une séquence d'ADN, avec pour objectif principal de trouver des configurations permettant le bouclage de la structure (plasmides).
 
